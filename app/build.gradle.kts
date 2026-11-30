@@ -52,5 +52,4 @@ dependencies {
     implementation("androidx.appcompat:appcompat:1.6.1")
     implementation("com.google.android.material:material:1.11.0")
     implementation("com.android.billingclient:billing-ktx:7.1.1")
-    implementation("com.arthenica:ffmpeg-kit-full:6.0-2")
 }
