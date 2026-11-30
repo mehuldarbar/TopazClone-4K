@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://android.com"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/tvGpuStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Checking Phone GPU..."
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btnSelectMedia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. Select Photo or Video" />
+
+    <TextView
+        android:id="@+id/tvSelectedFile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No file selected"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="24dp"/>
+
+    <Button
+        android:id="@+id/btn2kFree"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. Upscale 2K + 60FPS (FREE SAVE)"
+        android:backgroundTint="#2E7D32"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btn4kDemo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. View 4K Demo Preview (FREE)"
+        android:backgroundTint="#1565C0"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btn4kSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="4. Save Full 4K + 60FPS (PRO SUBSCRIPTION)"
+        android:backgroundTint="#C62828"/>
+
+</LinearLayout>
